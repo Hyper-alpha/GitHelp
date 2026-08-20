@@ -1,0 +1,10 @@
+streamlit
+gitpython
+radon
+networkx
+pyvis
+requests
+plotly
+fpdf
+pandas
+google-genai

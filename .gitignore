@@ -1,0 +1,28 @@
+# Secrets — never commit your API key
+.streamlit/secrets.toml
+
+# Cloned repos from analysis (large, not needed in git)
+cloned_repos/
+
+# SQLite history database (ephemeral on cloud)
+history.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated report files
+*.pdf
+graph.html
+map.html
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+.idea/
